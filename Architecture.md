@@ -1,8 +1,12 @@
-TODO: Clean all of this up.
-
 # Packages
 
-TODO
+Packages are what define a service to PlayPen. They contain a package.json metadata file which defines how a package works, and additional files which make up the service.
+
+Packages have the extension `.p3` but are just normal zip archives. When creating a package, it is recommended to use the `playpen-p3` tool as it will validate the package in addition to creating the archive.
+
+Packages are uploaded via `playpen-cli upload` to the network coordinator (see below), which then acts as a package repository. They are downloaded by local coordinators as needed.
+
+Packages may have dependencies on other packages, allowing you to split out reusable parts of services and configuration. You can then use [StringTemplate](http://www.stringtemplate.org/) to adjust configuration based on either parameters or the package metadata.
 
 # Network Architecture
 
@@ -20,4 +24,4 @@ The NC __must__ be running in order to make any changes to the network state (su
 
 ## Local Coordinator
 
-Local coordinators do the dirty work. I need to finish writing this.
+Local coordinators do the dirty work and actually run the services. They connect to the NC and receive instructions from it.
