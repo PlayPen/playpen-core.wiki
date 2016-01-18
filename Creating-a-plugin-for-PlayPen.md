@@ -1,6 +1,6 @@
 # Caveat lector
 
-You will need to have a basic knowledge of Java. PlayPen plugins currently only run on the network coordinator.
+You will need to have some knowledge of Java, as large parts of PlayPen are undocumented. PlayPen plugins currently only run on the network coordinator.
 
 # Setting up your environment
 
