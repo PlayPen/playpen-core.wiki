@@ -27,7 +27,7 @@ Let's create the plugin class now:
 ```java
 package io.playpen.plugin.example;
 
-import io.playpen.plugin.AbstractPlugin;
+import io.playpen.core.plugin.AbstractPlugin;
 
 public class MCBalancerPlugin extends AbstractPlugin {
 }
