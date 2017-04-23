@@ -25,3 +25,7 @@ The NC __must__ be running in order to make any changes to the network state (su
 ## Local Coordinator
 
 Local coordinators do the dirty work and actually run the services. They connect to the NC and receive instructions from it.
+
+## Clients
+
+Clients are actually a special case of a local coordinator. They connect to the NC and act just like a LC, but their connections are generally short-lived and usually invoke only client-specific commands.
